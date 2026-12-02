@@ -1,0 +1,44 @@
+{
+  "slug": "canvas2d-tone-mapping",
+  "chromestatusId": 5077164932333568,
+  "title": "Canvas 2D `toneMapping`",
+  "category": "js",
+  "impact": "new",
+  "status": "beta",
+  "milestone": 160,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 160,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "2D 캔버스 컨텍스트 설정에 `toneMapping` 옵션이 생겨 HDR 내용을 `standard` 또는 `extended` 방식으로 표시할 수 있다.",
+  "whyKo": "2D 캔버스는 기본적으로 내용을 SDR 색 범위로 제한했고, float16 캔버스의 HDR 값을 그대로 보여 줄 방법이 없었다. WebGPU의 톤 매핑 설정과 같은 방식으로 제어할 수 있다.",
+  "exampleLang": "js",
+  "exampleCode": "const ctx = canvas.getContext('2d', {\n  colorType: 'float16',\n  toneMapping: { mode: 'extended' },\n});",
+  "guideKo": "미지원 브라우저에서는 옵션이 무시되어 SDR로 표시된다. HDR이 필수가 아니라면 SDR 결과로도 어색하지 않게 만든다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": null,
+  "demo": null,
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode",
+    "featureTest"
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/5077164932333568",
+    "https://github.com/whatwg/html/pull/11734"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}

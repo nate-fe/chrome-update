@@ -1,0 +1,7 @@
+{
+  "milestone": 160,
+  "status": "beta",
+  "stableDate": "2027-01-05",
+  "headlineKo": "SVG 경로는 객체로, 정규식은 입력 전체 기준으로",
+  "summaryKo": "SVG Path Data API, AudioWorklet 공용 포트, Canvas 2D 톤 매핑과 `TextMetrics` 확장, Prompt API `samplingMode`, 정규식 `\\A`·`\\z`·`\\Z`가 들어오고 `createDTMFSender()`는 제거된다."
+}

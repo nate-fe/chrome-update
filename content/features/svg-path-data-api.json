@@ -1,0 +1,46 @@
+{
+  "slug": "svg-path-data-api",
+  "chromestatusId": 4787972240179200,
+  "title": "SVG Path Data API",
+  "category": "js",
+  "impact": "new",
+  "status": "beta",
+  "milestone": 160,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 160,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "`SVGPathElement`에 `getPathData()`, `setPathData()`, `getPathSegmentAtLength()`가 추가되어 `d` 속성을 문자열 파싱 없이 다룬다.",
+  "whyKo": "`SVGPathSegList`가 Chromium 48에서 제거된 뒤로 경로 편집은 `d` 문자열을 직접 파싱·직렬화하거나 폴리필에 의존해야 했다. 이제 `{type, values}` 배열로 읽고 쓴다.",
+  "exampleLang": "js",
+  "exampleCode": "const path = document.querySelector('path');\nconst data = path.getPathData({ normalize: true });\ndata[0].values[0] += 10;\npath.setPathData(data);",
+  "guideKo": "`normalize: true`를 주면 경로가 `M`, `L`, `C`, `Z` 절대 명령으로 단순화된다. 세 메서드 모두 `d` 속성의 기본값만 다루며 CSS 계산값이나 애니메이션 값은 반영하지 않는다. 미지원 브라우저는 기존 폴리필을 남겨 둔다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": {
+    "kind": "js",
+    "expr": "typeof SVGPathElement !== 'undefined' && 'getPathData' in SVGPathElement.prototype"
+  },
+  "demo": null,
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support"
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/4787972240179200",
+    "https://w3c.github.io/svgwg/specs/paths/#InterfaceSVGPathData",
+    "https://docs.google.com/document/d/1uCVUqYGKgsCCu7LEtEdO3Yuea-MT-I2XsU6Eoe3mlQI/edit?usp=sharing"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}

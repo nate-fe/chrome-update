@@ -1,0 +1,44 @@
+{
+  "slug": "canvas-enhanced-textmetrics",
+  "chromestatusId": 5075532483657728,
+  "title": "Canvas `TextMetrics` 확장",
+  "category": "js",
+  "impact": "new",
+  "status": "beta",
+  "milestone": 160,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 160,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "Canvas 2D 텍스트 API가 글자 모양 잡기(shaping) 정보, 선택 영역 사각형, 경계 상자 조회, 글리프 묶음 단위 그리기를 지원한다.",
+  "whyKo": "기존 `TextMetrics`는 텍스트 전체 단위 측정값만 줘서, 에디터의 선택·캐럿·히트 테스트나 글자별 애니메이션은 근사치로 우회해야 했다. 이제 클러스터 단위 정보로 정확하게 만들 수 있다.",
+  "exampleLang": "js",
+  "exampleCode": "const m = ctx.measureText('Hello');\nconsole.log(m.width);\n// 새로 추가된 세부 조회 메서드는\n// 원문 explainer 참고",
+  "guideKo": null,
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": null,
+  "demo": null,
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode",
+    "featureTest"
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/5075532483657728",
+    "https://github.com/whatwg/html/pull/11000"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}

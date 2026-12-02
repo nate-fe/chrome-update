@@ -1,0 +1,51 @@
+{
+  "slug": "web-app-launch-focus-existing-activation",
+  "chromestatusId": 5191118118584320,
+  "title": "`focus-existing` 실행 시 사용자 활성화",
+  "category": "js",
+  "impact": "changed",
+  "status": "beta",
+  "milestone": 160,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 160,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "`launch_handler`의 `focus-existing`으로 실행이 기존 창에 전달될 때 그 창에 일시적 사용자 활성화가 부여된다.",
+  "whyKo": "이전에는 `launchQueue` 소비자가 활성화 없이 실행되어 `window.open()`이나 `requestFullscreen()` 같은 활성화 필요 API를 호출할 수 없었다. 이제 다른 문서의 실행을 별도 창으로 열 수 있다.",
+  "exampleLang": "js",
+  "exampleCode": "launchQueue.setConsumer((params) => {\n  if (isOtherWorkspace(params.targetURL)) {\n    window.open(params.targetURL);\n  }\n});",
+  "guideKo": "기존에 활성화가 없다고 가정하고 만든 우회 코드가 있다면 동작을 확인한다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": null,
+  "demo": null,
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode"
+  ],
+  "scan": [
+    {
+      "lang": "js",
+      "pattern": "\\blaunchQueue\\b",
+      "level": "check",
+      "noteKo": "`focus-existing` 실행 시 사용자 활성화가 부여되므로 `launchQueue` 소비자 동작을 확인한다"
+    }
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/5191118118584320",
+    "https://wicg.github.io/web-app-launch/#dfn-prepare-an-application-context"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}

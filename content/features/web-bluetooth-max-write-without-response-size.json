@@ -1,0 +1,45 @@
+{
+  "slug": "web-bluetooth-max-write-without-response-size",
+  "chromestatusId": 5177569273053184,
+  "title": "Web Bluetooth `maxWriteWithoutResponseSize`",
+  "category": "js",
+  "impact": "new",
+  "status": "beta",
+  "milestone": 160,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 160,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "`BluetoothRemoteGATTServer.maxWriteWithoutResponseSize`가 `writeValueWithoutResponse()`로 한 번에 보낼 수 있는 최대 크기를 알려 준다.",
+  "whyKo": "그동안은 20바이트로 고정하거나 플랫폼별 추정, 시험 쓰기로 대응해야 했다. 이제 값을 읽어 청크 크기를 정하고 더 큰 MTU로 전송 속도를 높일 수 있다.",
+  "exampleLang": "js",
+  "exampleCode": "const size = server.maxWriteWithoutResponseSize;\nfor (let i = 0; i < data.length; i += size) {\n  await ch.writeValueWithoutResponse(\n    data.slice(i, i + size));\n}",
+  "guideKo": "값이 바뀌면 `maxwritewithoutresponsesizechanged` 이벤트가 발생한다. 미지원 브라우저에서는 `undefined`이므로 기존 20바이트 값을 폴백으로 둔다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": {
+    "kind": "js",
+    "expr": "typeof BluetoothRemoteGATTServer !== 'undefined' && 'maxWriteWithoutResponseSize' in BluetoothRemoteGATTServer.prototype"
+  },
+  "demo": null,
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support"
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/5177569273053184",
+    "https://pr-preview.s3.amazonaws.com/hjanuschka/web-bluetooth/pull/672.html#dom-bluetoothremotegattserver-maxwritewithoutresponsesize"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}
