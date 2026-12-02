@@ -1,0 +1,46 @@
+{
+  "slug": "csspseudoelement-selectortext",
+  "chromestatusId": 5071155760332800,
+  "title": "`CSSPseudoElement.selectorText`",
+  "category": "js",
+  "impact": "new",
+  "status": "beta",
+  "milestone": 160,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 160,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "`CSSPseudoElement`에 `selectorText`가 생겨, 그 의사 요소를 CSS에서 고를 때 쓰는 선택자 문자열을 돌려준다.",
+  "whyKo": "뷰 전환처럼 같은 종류의 의사 요소가 여러 개일 때 `::view-transition-group`만으로는 구분이 안 된다. `selectorText`는 `::view-transition-group(foo)`처럼 인자까지 포함해 돌려준다.",
+  "exampleLang": "js",
+  "exampleCode": "const pe = el.pseudo('::view-transition-group(foo)');\nconsole.log(pe.selectorText);\n// \"::view-transition-group(foo)\"",
+  "guideKo": "미지원 브라우저에서는 `selectorText`가 `undefined`이므로 값을 쓰기 전에 존재 여부를 확인한다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": {
+    "kind": "js",
+    "expr": "typeof CSSPseudoElement !== 'undefined' && 'selectorText' in CSSPseudoElement.prototype"
+  },
+  "demo": null,
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode"
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/5071155760332800",
+    "https://drafts.csswg.org/css-pseudo-4/#dom-csspseudoelement-selectortext"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}

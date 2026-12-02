@@ -1,0 +1,51 @@
+{
+  "slug": "rtcpeerconnection-createdtmfsender-removal",
+  "chromestatusId": 5160724576993280,
+  "title": "`createDTMFSender()` 제거",
+  "category": "deprecation",
+  "impact": "removed",
+  "status": "deprecated",
+  "milestone": 160,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 160,
+      "channel": "beta",
+      "note": "ChromeStatus: Deprecated"
+    }
+  ],
+  "summaryKo": "160부터 `RTCPeerConnection.createDTMFSender()`가 제거된다.",
+  "whyKo": "WebRTC 표준에 없는 레거시 메서드로 Blink만 구현하고 있었다. Interop 2026의 일환으로 제거되며, 호출하는 코드는 오류가 난다.",
+  "exampleLang": "js",
+  "exampleCode": "// 160부터 createDTMFSender()는 없다\nconst sender = pc.getSenders()\n  .find((s) => s.track?.kind === 'audio');\nsender.dtmf.insertDTMF('123');",
+  "guideKo": "`pc.createDTMFSender(track)` 호출을 오디오 트랙의 `RTCRtpSender`에서 얻는 `dtmf`(`RTCDTMFSender`)로 바꾼다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": null,
+  "demo": null,
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode"
+  ],
+  "scan": [
+    {
+      "lang": "js",
+      "pattern": "\\bcreateDTMFSender\\b",
+      "level": "fix",
+      "noteKo": "`createDTMFSender()`는 160부터 제거된다. `RTCRtpSender.dtmf`를 쓴다"
+    }
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/5160724576993280",
+    "https://w3c.github.io/webrtc-pc/#dom-rtcpeerconnection"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}
