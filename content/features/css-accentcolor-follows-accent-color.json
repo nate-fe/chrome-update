@@ -4,7 +4,7 @@
   "title": "`AccentColor`가 `accent-color` 값을 따름",
   "category": "css",
   "impact": "changed",
-  "status": "beta",
+  "status": "shipped",
   "milestone": 159,
   "tags": [],
   "history": [
@@ -12,6 +12,11 @@
       "milestone": 159,
       "channel": "beta",
       "note": "ChromeStatus: Enabled by default"
+    },
+    {
+      "milestone": 159,
+      "channel": "stable",
+      "note": "2026-12-08 stable 출시"
     }
   ],
   "summaryKo": "`AccentColor`와 `AccentColorText` 키워드가 OS 강조색만이 아니라 요소에 적용된 `accent-color` 값을 반영한다.",

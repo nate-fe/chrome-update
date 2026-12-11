@@ -4,7 +4,7 @@
   "title": "`background-*` 계산값의 레이어 수 독립",
   "category": "css",
   "impact": "changed",
-  "status": "beta",
+  "status": "shipped",
   "milestone": 159,
   "tags": [],
   "history": [
@@ -12,6 +12,11 @@
       "milestone": 159,
       "channel": "beta",
       "note": "ChromeStatus: Enabled by default"
+    },
+    {
+      "milestone": 159,
+      "channel": "stable",
+      "note": "2026-12-08 stable 출시"
     }
   ],
   "summaryKo": "`background-*` 개별 속성의 계산값이 `background-image` 레이어 수에 맞춰 반복·잘리지 않고 작성한 쉼표 값 개수를 그대로 유지한다.",
