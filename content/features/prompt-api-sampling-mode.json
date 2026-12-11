@@ -1,0 +1,44 @@
+{
+  "slug": "prompt-api-sampling-mode",
+  "chromestatusId": 6325545693478912,
+  "title": "Prompt API `samplingMode`",
+  "category": "js",
+  "impact": "new",
+  "status": "beta",
+  "milestone": 160,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 160,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "Prompt API에서 `samplingMode` 프리셋으로 언어 모델 출력의 일관성과 창의성을 조절한다.",
+  "whyKo": "`temperature`, `topK` 같은 수치는 모델마다 의미가 달라 노출되지 않았다. `most-predictable`부터 `most-creative`까지 7단계 프리셋으로 데이터 추출에는 일관되게, 아이디어 발상에는 다양하게 설정한다.",
+  "exampleLang": "js",
+  "exampleCode": "const session = await LanguageModel.create({\n  samplingMode: 'most-predictable',\n});\nconst out = await session.prompt('...');",
+  "guideKo": "기본값은 `balanced`다. 미지원 브라우저에서는 옵션이 무시되므로 `LanguageModel` 존재 여부를 먼저 확인한다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": null,
+  "demo": null,
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode",
+    "featureTest"
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/6325545693478912",
+    "https://webmachinelearning.github.io/prompt-api"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}

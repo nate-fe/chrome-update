@@ -1,0 +1,47 @@
+{
+  "slug": "audioworklet-shared-port",
+  "chromestatusId": 5079784523694080,
+  "title": "`AudioWorklet` 공용 `MessagePort`",
+  "category": "js",
+  "impact": "new",
+  "status": "beta",
+  "milestone": 160,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 160,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "`AudioWorklet`과 `AudioWorkletGlobalScope`에 공용 `port`가 생겨 메인 스레드와 워클릿 전역 스코프가 직접 메시지를 주고받는다.",
+  "whyKo": "초기화 데이터나 제어 메시지를 보내려고 더미 `AudioWorkletProcessor`를 만들던 우회 코드가 필요 없어진다. `audioContext.audioWorklet.port`를 기대하는 Emscripten 코드도 동작한다.",
+  "exampleLang": "js",
+  "exampleCode": "await ctx.audioWorklet.addModule('proc.js');\nctx.audioWorklet.port.postMessage({ type: 'init' });\n// proc.js 안에서\nport.onmessage = (e) => { /* ... */ };",
+  "guideKo": "미지원 브라우저를 위해 기존 더미 프로세서 방식을 폴백으로 남기려면 `audioWorklet.port` 존재 여부로 분기한다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": {
+    "kind": "js",
+    "expr": "typeof AudioWorklet !== 'undefined' && 'port' in AudioWorklet.prototype"
+  },
+  "demo": null,
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode"
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/5079784523694080",
+    "https://webaudio.github.io/web-audio-api/#dom-audioworklet-port",
+    "https://developer.mozilla.org/docs/Web/API/AudioWorkletGlobalScope/port"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}
