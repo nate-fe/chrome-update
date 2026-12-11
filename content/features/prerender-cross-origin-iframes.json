@@ -4,7 +4,7 @@
   "title": "크로스 오리진 iframe 프리렌더링",
   "category": "js",
   "impact": "new",
-  "status": "beta",
+  "status": "shipped",
   "milestone": 159,
   "tags": [],
   "history": [
@@ -12,6 +12,11 @@
       "milestone": 159,
       "channel": "beta",
       "note": "ChromeStatus: Enabled by default"
+    },
+    {
+      "milestone": 159,
+      "channel": "stable",
+      "note": "2026-12-08 stable 출시"
     }
   ],
   "summaryKo": "최상위 문서의 응답에 `Supports-Loading-Mode: prerender-cross-origin-frames` 헤더가 있으면 크로스 오리진 iframe까지 프리렌더링한다.",

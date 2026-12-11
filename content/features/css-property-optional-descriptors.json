@@ -4,7 +4,7 @@
   "title": "`@property` 디스크립터 생략 허용",
   "category": "css",
   "impact": "new",
-  "status": "beta",
+  "status": "shipped",
   "milestone": 159,
   "tags": [],
   "history": [
@@ -12,6 +12,11 @@
       "milestone": 159,
       "channel": "beta",
       "note": "ChromeStatus: Enabled by default"
+    },
+    {
+      "milestone": 159,
+      "channel": "stable",
+      "note": "2026-12-08 stable 출시"
     }
   ],
   "summaryKo": "`@property` 규칙과 `CSS.registerProperty()`에서 모든 디스크립터를 생략할 수 있고, 생략하면 범용 syntax, 상속, 보장된 무효 초기값이 기본이 된다.",

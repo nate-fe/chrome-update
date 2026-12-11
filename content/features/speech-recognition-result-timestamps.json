@@ -4,7 +4,7 @@
   "title": "`SpeechRecognitionResult` 타임스탬프",
   "category": "js",
   "impact": "new",
-  "status": "beta",
+  "status": "postponed",
   "milestone": 159,
   "tags": [],
   "history": [
@@ -12,6 +12,16 @@
       "milestone": 159,
       "channel": "beta",
       "note": "ChromeStatus: Enabled by default"
+    },
+    {
+      "milestone": 159,
+      "channel": "stable",
+      "note": "2026-12-08 stable 출시"
+    },
+    {
+      "milestone": 159,
+      "channel": "mention",
+      "note": "Chrome 159 stable에서 기본 비활성 확인 (2026-12-11, 자동 검사)"
     }
   ],
   "summaryKo": "`SpeechRecognitionResult`에 인식된 발화의 시작·끝 시각을 초 단위로 알려 주는 `speechStartTime`, `speechEndTime`이 추가된다.",
@@ -32,7 +42,8 @@
   "before": null,
   "after": null,
   "needsCheck": [
-    "support"
+    "support",
+    "milestone"
   ],
   "sources": [
     "https://chromestatus.com/feature/5811907077472256",

@@ -4,7 +4,7 @@
   "title": "서비스 워커 정적 라우팅 취소 오류 메시지",
   "category": "js",
   "impact": "changed",
-  "status": "beta",
+  "status": "shipped",
   "milestone": 159,
   "tags": [],
   "history": [
@@ -12,6 +12,11 @@
       "milestone": 159,
       "channel": "beta",
       "note": "ChromeStatus: Enabled by default"
+    },
+    {
+      "milestone": 159,
+      "channel": "stable",
+      "note": "2026-12-08 stable 출시"
     }
   ],
   "summaryKo": "`race-network-and-fetch-handler`로 경쟁한 `fetch(event.request)`가 헤더 도착 전에 취소되면 `Failed to fetch` 대신 취소 전용 `TypeError` 메시지로 거부된다.",
