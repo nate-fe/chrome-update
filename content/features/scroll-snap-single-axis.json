@@ -4,7 +4,7 @@
   "title": "단일 축 스크롤 컨테이너의 스크롤 스냅",
   "category": "css",
   "impact": "changed",
-  "status": "beta",
+  "status": "shipped",
   "milestone": 159,
   "tags": [],
   "history": [
@@ -12,6 +12,11 @@
       "milestone": 159,
       "channel": "beta",
       "note": "ChromeStatus: Enabled by default"
+    },
+    {
+      "milestone": 159,
+      "channel": "stable",
+      "note": "2026-12-08 stable 출시"
     }
   ],
   "summaryKo": "`overflow: auto clip` 같은 단일 축 스크롤 컨테이너가 스크롤 스냅 영역을 축별로 나눠 처리하고, 스크롤하지 않는 축은 가장 가까운 상위 스크롤 컨테이너로 넘긴다.",

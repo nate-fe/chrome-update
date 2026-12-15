@@ -4,7 +4,7 @@
   "title": "`CSSImportRule.styleSheet`가 `null` 반환",
   "category": "js",
   "impact": "changed",
-  "status": "beta",
+  "status": "shipped",
   "milestone": 159,
   "tags": [],
   "history": [
@@ -12,6 +12,11 @@
       "milestone": 159,
       "channel": "beta",
       "note": "ChromeStatus: Enabled by default"
+    },
+    {
+      "milestone": 159,
+      "channel": "stable",
+      "note": "2026-12-08 stable 출시"
     }
   ],
   "summaryKo": "`@import` 규칙에 연결된 스타일시트가 없으면(`supports()` 조건이 거짓인 경우 포함) `CSSImportRule.styleSheet`가 `null`을 돌려준다.",

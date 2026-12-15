@@ -4,7 +4,7 @@
   "title": "`setMicrophoneActive()`·`setCameraActive()`가 Promise 반환",
   "category": "js",
   "impact": "changed",
-  "status": "beta",
+  "status": "shipped",
   "milestone": 159,
   "tags": [],
   "history": [
@@ -12,6 +12,11 @@
       "milestone": 159,
       "channel": "beta",
       "note": "ChromeStatus: Enabled by default"
+    },
+    {
+      "milestone": 159,
+      "channel": "stable",
+      "note": "2026-12-08 stable 출시"
     }
   ],
   "summaryKo": "`navigator.mediaSession.setMicrophoneActive()`와 `setCameraActive()`가 `undefined` 대신 `Promise<undefined>`를 돌려준다.",
