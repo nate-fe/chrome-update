@@ -1,0 +1,49 @@
+{
+  "slug": "translator-api-android",
+  "chromestatusId": 5106126157905920,
+  "title": "Android Chrome의 Translator API",
+  "category": "js",
+  "impact": "new",
+  "status": "beta",
+  "milestone": 161,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 161,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "Chrome for Android(Custom Tabs 포함)에서도 `Translator` API로 기기 안의 모델로 텍스트를 번역할 수 있다.",
+  "whyKo": "페이지 텍스트를 클라우드로 보내지 않고 낮은 지연으로, 오프라인에서도 번역할 수 있다. 모바일 웹 앱에서도 같은 코드를 쓸 수 있게 된다.",
+  "exampleLang": "js",
+  "exampleCode": "if ('Translator' in self) {\n  // 모델 다운로드 여부는 availability()로 확인\n  console.log('Translator 사용 가능');\n}",
+  "guideKo": "`Translator` 존재 여부로 기능을 확인하고, 없으면 서버 번역 등 기존 방식을 폴백으로 둔다. 엔터프라이즈 정책 `TranslatorAPIAllowed`로 막힐 수 있다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": {
+    "kind": "js",
+    "expr": "'Translator' in self"
+  },
+  "demo": null,
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode"
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/5106126157905920",
+    "https://webmachinelearning.github.io/translation-api/#translator-api",
+    "https://developer.chrome.com/docs/ai/translator-api",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Translator_and_Language_Detector_APIs",
+    "https://developer.chrome.com/blog/pb-jiohotstar-translation-ai"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}

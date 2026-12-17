@@ -1,0 +1,7 @@
+{
+  "milestone": 161,
+  "status": "beta",
+  "stableDate": "2027-01-19",
+  "headlineKo": "색은 한 번에 섞고, 요소 위치는 표준으로",
+  "summaryKo": "`color-mix()`가 여러 색을 받고, `random-item()`과 `getBoxQuads()` 같은 지오메트리 API가 추가되며, 스크롤 타임라인 이름 규칙과 Digital Credentials 프로토콜 처리가 바뀐다."
+}

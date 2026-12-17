@@ -1,0 +1,55 @@
+{
+  "slug": "scroll-timeline-tree-scope",
+  "chromestatusId": 5097864555528192,
+  "title": "타임라인 이름의 트리 범위 매칭",
+  "category": "css",
+  "impact": "changed",
+  "status": "beta",
+  "milestone": 161,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 161,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "스크롤 기반 애니메이션의 타임라인 이름 매칭이 플랫 트리 기준에서 트리 범위(tree-scope) 기준으로 바뀐다.",
+  "whyKo": "뷰 트랜지션 등 다른 기능의 이름 규칙과 맞추고 shadow DOM 내부 노출을 줄이기 위한 변경이다. shadow DOM 안에서 선언한 타임라인을 바깥 애니메이션이 쓰던 코드는 더 이상 매칭되지 않는다.",
+  "exampleLang": "css",
+  "exampleCode": ".list { scroll-timeline: --list; }\n.bar {\n  animation: grow linear;\n  animation-timeline: --list;\n}",
+  "guideKo": "shadow DOM 안에서 선언한 타임라인을 바깥 요소에서 쓰고 있다면 같은 트리 범위에서 선언하도록 옮긴다. 영향 받는 페이지는 극히 드물다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": null,
+  "demo": null,
+  "preview": {
+    "html": "<div class=\"list\"><div class=\"bar\"></div></div>",
+    "css": ".list { width: 200px; height: 60px; overflow: auto; border: 1px solid var(--line); }\n.bar { height: 120px; background: var(--panel); }"
+  },
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode"
+  ],
+  "scan": [
+    {
+      "lang": "css",
+      "pattern": "\\banimation-timeline\\s*:",
+      "level": "check",
+      "noteKo": "shadow DOM 안에서 선언한 타임라인을 바깥에서 쓰면 더 이상 매칭되지 않는다"
+    }
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/5097864555528192",
+    "https://www.w3.org/TR/scroll-animations-1/#timeline-scoping"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}
