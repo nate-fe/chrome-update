@@ -1,0 +1,61 @@
+{
+  "slug": "scroll-timeline-names-global",
+  "chromestatusId": 6259062047113216,
+  "title": "스크롤 타임라인 이름 기본 전역화",
+  "category": "css",
+  "impact": "changed",
+  "status": "beta",
+  "milestone": 161,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 161,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "스크롤 기반 애니메이션의 타임라인 이름이 기본적으로 전역 범위가 되고, 이름이 겹치면 트리 순서상 마지막 선언이 적용된다.",
+  "whyKo": "기존 Chrome 구현은 명세와 달랐다. 앵커 이름처럼 이름이 전역으로 동작하도록 바뀌어, 같은 이름을 여러 곳에서 선언한 코드는 결과가 달라질 수 있다.",
+  "exampleLang": "css",
+  "exampleCode": ".list { scroll-timeline: --list; }\n.bar {\n  animation: grow linear;\n  animation-timeline: --list;\n}",
+  "guideKo": "같은 타임라인 이름을 여러 요소에 선언했다면 이름을 고유하게 바꾸거나 `timeline-scope`로 범위를 지정한다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": null,
+  "demo": null,
+  "preview": {
+    "html": "<div class=\"list\"><div class=\"bar\"></div></div>",
+    "css": ".list { width: 200px; height: 60px; overflow: auto; border: 1px solid var(--line); }\n.bar { height: 120px; background: var(--panel); }"
+  },
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode"
+  ],
+  "scan": [
+    {
+      "lang": "css",
+      "pattern": "\\b(scroll|view)-timeline(-name)?\\s*:",
+      "level": "check",
+      "noteKo": "타임라인 이름이 전역 범위가 되고 이름 충돌 시 마지막 선언이 적용된다"
+    },
+    {
+      "lang": "css",
+      "pattern": "\\btimeline-scope\\b",
+      "level": "check",
+      "noteKo": "타임라인 이름 범위 규칙이 바뀌어 동작을 확인해야 한다"
+    }
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/6259062047113216",
+    "https://www.w3.org/TR/scroll-animations-1/#timeline-scoping"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}

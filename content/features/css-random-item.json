@@ -1,0 +1,51 @@
+{
+  "slug": "css-random-item",
+  "chromestatusId": 5168050646155264,
+  "title": "CSS `random-item()`",
+  "category": "css",
+  "impact": "new",
+  "status": "beta",
+  "milestone": 161,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 161,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "`random-item()`으로 주어진 값 목록 중 하나를 무작위로 고른다.",
+  "whyKo": "`random()`은 숫자 범위에서만 값을 만들었다. `random-item()`은 색이나 키워드 같은 값 중에서 무작위로 고를 수 있어 JS 없이 요소마다 다른 값을 줄 수 있다.",
+  "exampleLang": "css",
+  "exampleCode": ".chip {\n  background: random-item(--c, red, green, blue);\n}",
+  "guideKo": "미지원 브라우저에서는 선언이 무시되므로 고정 색을 먼저 적어 둔다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": {
+    "kind": "css",
+    "decl": "color: random-item(--c, red, blue)"
+  },
+  "demo": null,
+  "preview": {
+    "html": "<div class=\"row\"><i class=\"chip\"></i><i class=\"chip\"></i><i class=\"chip\"></i><i class=\"chip\"></i></div>",
+    "css": ".row { display: flex; gap: 8px; }\n.chip { width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }"
+  },
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode",
+    "featureTest"
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/5168050646155264",
+    "https://drafts.csswg.org/css-values-5/#funcdef-random-item"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}

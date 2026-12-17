@@ -1,0 +1,50 @@
+{
+  "slug": "css-color-mix-multiple",
+  "chromestatusId": 5009529854099456,
+  "title": "`color-mix()` 여러 색 혼합",
+  "category": "css",
+  "impact": "new",
+  "status": "beta",
+  "milestone": 161,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 161,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "`color-mix()`가 정확히 두 색이 아니라 하나 이상의 색을 받아 순서대로 섞는다.",
+  "whyKo": "세 가지 이상의 색을 섞으려면 `color-mix()`를 중첩하고 안쪽 비율을 직접 계산해야 했다. 이제 한 함수 안에 색을 나열하면 된다.",
+  "exampleLang": "css",
+  "exampleCode": ".mix {\n  background: color-mix(in oklch, red, green 20%, blue);\n}\n.tint {\n  color: color-mix(in hsl, teal);\n}",
+  "guideKo": "미지원 브라우저에서는 선언이 무시되므로 단색이나 중첩 `color-mix()`를 먼저 적어 둔다. 비율 합이 100% 미만이면 결과가 반투명해진다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": {
+    "kind": "css",
+    "decl": "color: color-mix(in srgb, red, green, blue)"
+  },
+  "demo": null,
+  "preview": {
+    "html": "<div class=\"mix\"></div>",
+    "css": ".mix { width: 220px; height: 48px; border: 1px solid var(--line); border-radius: 6px; }"
+  },
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support"
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/5009529854099456",
+    "https://drafts.csswg.org/css-color-5/#color-mix",
+    "https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/CSSColorMix/explainer.md"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}
