@@ -1,0 +1,46 @@
+{
+  "slug": "cssom-view-geometry-utils",
+  "chromestatusId": 6015941766807552,
+  "title": "CSSOM View 지오메트리 유틸리티",
+  "category": "js",
+  "impact": "new",
+  "status": "beta",
+  "milestone": 161,
+  "tags": [],
+  "history": [
+    {
+      "milestone": 161,
+      "channel": "beta",
+      "note": "ChromeStatus: Enabled by default"
+    }
+  ],
+  "summaryKo": "`Element`, `Text`, `Document`에서 `getBoxQuads()`와 `convertQuadFromNode()`, `convertRectFromNode()`, `convertPointFromNode()`를 쓸 수 있다.",
+  "whyKo": "레이아웃·스크롤·변형이 적용된 정확한 박스 좌표를 얻고 노드 사이에서 좌표를 변환하려면 조상 요소를 따라가며 행렬을 직접 계산해야 했다. 이제 표준 `DOMQuad`, `DOMRect`, `DOMPoint`로 바로 받는다.",
+  "exampleLang": "js",
+  "exampleCode": "const quads = el.getBoxQuads();\nconst rect = quads[0].getBounds();\nconsole.log(rect.x, rect.y, rect.width);",
+  "guideKo": "미지원 브라우저에서는 `getBoundingClientRect()`와 직접 계산한 변환 행렬로 대응한다. 사용 전에 `typeof el.getBoxQuads === 'function'`로 확인한다.",
+  "support": {
+    "firefox": null,
+    "safari": null
+  },
+  "baseline": null,
+  "featureTest": {
+    "kind": "js",
+    "expr": "typeof Element.prototype.getBoxQuads === 'function'"
+  },
+  "demo": null,
+  "before": null,
+  "after": null,
+  "needsCheck": [
+    "support",
+    "exampleCode"
+  ],
+  "sources": [
+    "https://chromestatus.com/feature/6015941766807552",
+    "https://drafts.csswg.org/cssom-view/#the-geometryutils-interface"
+  ],
+  "review": {
+    "by": null,
+    "at": null
+  }
+}
